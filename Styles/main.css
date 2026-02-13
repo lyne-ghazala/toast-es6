@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 24px;
+}
+
+.demo{
+    margin-top: 16px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    max-width: 520px;
+}
+
+
+.field{
+    display: grid;
+    gap: 6px;
+}
+
+.field input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+button{
+    padding: 10px 12px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Zone où les toasts vont apparaître */
+.toast-viewport{
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 320px;
+}
+
+/* Un toast */
+.toast{
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+/* Couleurs selon type */
+.toast--success{ border-left: 8px solid #80d59e; }
+.toast--info{ border-left: 8px solid #9cb5dc; }
+.toast--error{ border-left: 8px solid #f6b4cc; }

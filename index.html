@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Toast demo (ES6)</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body>
+<main class="page">
+    <h1>Démo Toast (ES6 modules)</h1>
+
+    <section class="demo">
+        <label class="field">
+            <span>Message</span>
+            <input id="toastMessage" type="text" placeholder="Entrez votre message !" />
+        </label>
+
+        <div class="buttons">
+            <button data-type="success">Succès</button>
+            <button data-type="info">Info</button>
+            <button data-type="error">Erreur</button>
+        </div>
+
+        <p class="hint">Clique vite plusieurs fois pour voir le stacking.</p>
+    </section>
+</main>
+
+<!-- IMPORTANT: un seul import -->
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
